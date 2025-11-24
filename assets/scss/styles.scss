@@ -1,0 +1,32 @@
+:root {
+  --5ka: '5ka', sans-serif;
+  --heavy: 'lorrach-heavy', sans-serif;
+
+  --white: #ffffff;
+  --black: #333333;
+  --invalid: #ff002b;
+
+  --viola: #432e79;
+  --viola-light: #9479c4;
+  --red: #e6193a;
+  --green: #017a26;
+  --yellow: #f7bc70;
+  --yellow-light: #fddc9e;
+  --yellow-dark: #a7672f;
+
+  --yellow-gradient: linear-gradient(to right, var(--yellow-dark), var(--yellow-light), var(--yellow));
+  --bg: radial-gradient(circle at center, var(--viola-light), var(--viola));
+}
+
+@import 'fonts';
+@import 'reset';
+@import 'swiper';
+@import 'header';
+@import 'navigation';
+@import 'about';
+@import 'prizes';
+@import 'buttons';
+@import 'typography';
+@import 'footer';
+@import 'forms';
+@import 'popup';

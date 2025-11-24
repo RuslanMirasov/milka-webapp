@@ -1,0 +1,25 @@
+.footer {
+  display: block;
+  position: relative;
+  width: 100%;
+  z-index: 1;
+  padding: 20px 10px;
+  background: var(--green);
+  text-align: center;
+
+  p {
+    display: block;
+    max-width: 355px;
+    margin: 0 auto;
+    font-size: 12px;
+    line-height: 16px;
+    text-transform: uppercase;
+    a {
+      display: inline-block;
+      text-decoration: underline;
+      &:first-child {
+        margin-top: 16px;
+      }
+    }
+  }
+}

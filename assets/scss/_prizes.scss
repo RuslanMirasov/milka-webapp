@@ -1,0 +1,40 @@
+.section--prizes {
+  padding: 84px 0px 24px 0px;
+  background: url('../img/prizes/bg.webp') no-repeat center top;
+  background-size: 100% auto;
+
+  .slider {
+    position: relative;
+    margin-top: 15px;
+    img {
+      margin: auto;
+    }
+
+    p {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .title--16 {
+      margin-bottom: 5px;
+    }
+
+    .swiper-arrow {
+      top: auto;
+      bottom: 60px;
+      &[data-arrow-prev] {
+        left: -20px;
+      }
+      &[data-arrow-next] {
+        right: -20px;
+      }
+    }
+  }
+}
+
+.prizes-footer {
+  margin-top: 24px;
+  img {
+    margin: auto;
+  }
+}

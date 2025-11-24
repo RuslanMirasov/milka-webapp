@@ -1,0 +1,42 @@
+.navigation {
+  display: flex;
+  position: relative;
+  width: 100%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  background: url('../img/bg-navigation.webp') no-repeat center center;
+  background-size: 375px auto;
+  gap: 40px;
+
+  img {
+    margin-bottom: -32px;
+  }
+
+  .button {
+    margin-bottom: 20px;
+  }
+
+  ul {
+    display: flex;
+    position: relative;
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 30px;
+
+    li {
+      text-align: center;
+
+      a {
+        font-size: 20px;
+        line-height: 1;
+        text-transform: uppercase;
+        font-weight: 900;
+      }
+    }
+  }
+}

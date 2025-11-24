@@ -1,0 +1,28 @@
+.title {
+  font-family: var(--heavy);
+  font-weight: 800;
+  display: block;
+  width: 100%;
+
+  &.title--34 {
+    font-size: 34px;
+    line-height: 1;
+    text-transform: uppercase;
+    text-align: center;
+  }
+
+  &.title--36 {
+    font-size: 36px;
+    line-height: 1;
+    text-transform: uppercase;
+    text-align: center;
+  }
+
+  &.title--16 {
+    font-size: 16px;
+    line-height: 1.2;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+    text-align: center;
+  }
+}
