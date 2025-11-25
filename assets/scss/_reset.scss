@@ -125,6 +125,23 @@ a {
   padding-right: 24px;
 }
 
+.simplebar-track.simplebar-vertical {
+  width: 6px;
+  border-radius: 3px;
+  background: #dfdfdf;
+}
+
+.simplebar-scrollbar:before {
+  background-color: var(--black);
+  width: 6px;
+  left: 0px;
+  right: 0px;
+  top: 0px;
+  bottom: 0px;
+  opacity: 1 !important;
+  border-radius: 3px;
+}
+
 .ellipsis {
   max-width: 100%;
   white-space: nowrap;
