@@ -57,6 +57,20 @@
 
   &.button--red {
     background: var(--red);
+    text-shadow: none;
+    text-transform: uppercase;
+    border: none;
+    &.small {
+      margin: 8px auto 4px auto;
+    }
+  }
+
+  &.button--white {
+    background: var(--white);
+    text-shadow: none;
+    text-transform: uppercase;
+    border: none;
+    color: var(--viola);
   }
 
   &.full {

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/x-icon" href="./../assets/img/favicon.ico" />
+    <meta name="theme-color" content="#432E79" />
+    <meta name="description" content="description" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simplebar@latest/dist/simplebar.css" />
+    <link rel="stylesheet" href="./../assets/css/styles.min.css" />
+    <title>Личный кабинет</title>
+  </head>
+  <body class="body">
+    <!--HEADER-->
+    <header class="header">
+      <a href="./../" class="go-back">
+        <img src="./../assets/img/svg/arrow-left.svg" alt="Милка" />
+        <span>Назад</span>
+      </a>
+      <a href="./../">
+        <img src="./../assets/img/logo-milka.webp" width="82" height="40" alt="Милка" />
+      </a>
+      <a href="./../">
+        <img src="./../assets/img/logo-5ka.webp" width="40" height="40" alt="Пятёрочка" />
+      </a>
+    </header>
+
+    <main class="main">
+      <section class="section section--page no-bg">
+        <div class="container">
+          <h1 class="title title--34">Личный кабинет</h1>
+
+          <div class="user">
+            <div class="user__info">
+              <p>Nickname</p>
+              <span>id number</span>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <h2 class="title title--34">Мои чеки</h2>
+
+            <!-- <div class="empty">
+              <b>У вас пока нет чеков.</b>
+            </div> -->
+
+            <!--ВЫВОДИТЬ ТОЛЬКО ЕСЛИ ЕСТЬ ЧЕКИ-->
+            <div class="table table--checks">
+              <div class="custom-scrollbar" data-simplebar>
+                <ul class="checks">
+                  <li>
+                    <div class="checks__left">
+                      <span>11.12.2025</span>
+                      <span>Сумма чека</span>
+                      <span>5 325 ₽</span>
+                    </div>
+                    <div class="checks__right">
+                      <span>чек принят</span>
+                      <b>приз не выигран</b>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="checks__left">
+                      <span>11.12.2025</span>
+                      <span>Сумма чека</span>
+                      <span>5 325 ₽</span>
+                    </div>
+                    <div class="checks__right">
+                      <span>чек принят</span>
+                      <b>Cертификат в&nbsp;парфюмерный магазин, 10 000 ₽</b>
+                    </div>
+                    <button class="button button--red small full" data-popup-open="shere">Пригласить друга</button>
+                  </li>
+                  <li>
+                    <div class="checks__left">
+                      <span>29.07.2024</span>
+                      <span>Сумма чека</span>
+                      <span>200 000 ₽</span>
+                    </div>
+                    <div class="checks__right">
+                      <span>чек отклонен</span>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="checks__left">
+                      <span>17.04.2025</span>
+                      <span>Сумма чека</span>
+                      <span>200 000 ₽</span>
+                    </div>
+                    <div class="checks__right">
+                      <span>чек принят</span>
+                      <b>3 650 000 ₽ на&nbsp;праздники целый&nbsp;год</b>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="checks__left">
+                      <span>29.07.2024</span>
+                      <span>Сумма чека</span>
+                      <span>200 000 ₽</span>
+                    </div>
+                    <div class="checks__right">
+                      <span>чек в обработке</span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-block" data-slider>
+            <h2 class="title title--34">Мои призы</h2>
+
+            <!-- <div class="empty">
+              <b>У вас пока нет призов.</b>
+              <b>Загружайте чеки<br />и&nbsp;выигрывайте призы!</b>
+              <a href="#" class="button">Загрузить чек</a>
+            </div> -->
+
+            <!--ВЫВОДИТЬ ТОЛЬКО ЕСЛИ ЕСТЬ ПРИЗЫ-->
+            <div class="swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <p>Еженедельные призы<br />за покупку от&nbsp;1&nbsp;продукта</p>
+                  <img src="./../assets/img/prizes/prize-1.webp" width="250" height="156" alt="Милка" />
+                </div>
+
+                <div class="swiper-slide">
+                  <p>Еженедельные призы<br />за покупку от&nbsp;1&nbsp;продукта</p>
+                  <img src="./../assets/img/prizes/prize-2.webp" width="250" height="156" alt="Милка" />
+                </div>
+
+                <div class="swiper-slide">
+                  <p>Еженедельные призы<br />за покупку от&nbsp;1&nbsp;продукта</p>
+                  <img src="./../assets/img/prizes/prize-3.webp" width="250" height="156" alt="Милка" />
+                </div>
+
+                <div class="swiper-slide">
+                  <p>Еженедельные призы<br />за покупку от&nbsp;1&nbsp;продукта</p>
+                  <img src="./../assets/img/prizes/prize-4.webp" width="250" height="156" alt="Милка" />
+                </div>
+
+                <div class="swiper-slide">
+                  <p>Еженедельные призы<br />за покупку от&nbsp;3&nbsp;продуктов</p>
+                  <img src="./../assets/img/prizes/prize-5.webp" width="250" height="156" alt="Милка" />
+                </div>
+
+                <div class="swiper-slide">
+                  <p>Еженедельные призы<br />за покупку от&nbsp;3&nbsp;продуктов</p>
+                  <img src="./../assets/img/prizes/prize-6.webp" width="250" height="156" alt="Милка" />
+                </div>
+
+                <div class="swiper-slide">
+                  <p>Еженедельные призы<br />за покупку от&nbsp;3&nbsp;продуктов</p>
+                  <img src="./../assets/img/prizes/prize-7.webp" width="250" height="156" alt="Милка" />
+                </div>
+
+                <div class="swiper-slide">
+                  <p>Еженедельные призы<br />за покупку от&nbsp;3&nbsp;продуктов</p>
+                  <img src="./../assets/img/prizes/prize-8.webp" width="250" height="156" alt="Милка" />
+                </div>
+
+                <div class="swiper-slide">
+                  <p>Реферальный приз</p>
+                  <img src="./../assets/img/prizes/prize-9.webp" width="250" height="156" alt="Милка" />
+                </div>
+
+                <div class="swiper-slide">
+                  <p>Специальный приз</p>
+                  <img src="./../assets/img/prizes/prize-10.webp" width="250" height="156" alt="Милка" />
+                  <span>Ноутбук<br />за покупку 10 продуктов</span>
+                </div>
+
+                <div class="swiper-slide">
+                  <p>Специальный приз</p>
+                  <img src="./../assets/img/prizes/prize-11.webp" width="250" height="156" alt="Милка" />
+                  <span>Смартфон<br />за покупку 15 продуктов</span>
+                </div>
+
+                <div class="swiper-slide">
+                  <p>Супер приз</p>
+                  <img src="./../assets/img/prizes/prize-12.webp" width="250" height="156" alt="Милка" />
+                </div>
+              </div>
+
+              <button data-arrow-prev class="swiper-arrow"></button>
+              <button data-arrow-next class="swiper-arrow"></button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!--FOOTER-->
+    <footer class="footer">
+      <p>
+        Общий срок проведения акции — с&nbsp;1&nbsp;декабря 2025&nbsp;г. по&nbsp;15&nbsp;марта 2026&nbsp;г. Период совершения покупки и&nbsp;регистрации чеков —
+        с&nbsp;1&nbsp;декабря&nbsp;2025&nbsp;г. по&nbsp;31&nbsp;января 2026&nbsp;г. Внешний вид призов может отличаться от&nbsp;изображений в&nbsp;рекламных материалах.
+        Информацию об&nbsp;Организаторе акции, о&nbsp;правилах ее проведения, количестве призов, сроке, месте и&nbsp;порядке их&nbsp;получения можно узнать
+        в&nbsp;Чат-Боте Milka_PromoNY26_bot, отсканировав QR-код.
+        <a href="#">Политика&nbsp;конфиденциальности</a>
+        <a href="#">Пользовательское&nbsp;соглашение</a>
+      </p>
+    </footer>
+
+    <!--POPUPS-->
+    <div class="backdrop" data-backdrop>
+      <div class="popup" data-popup>
+        <!--Поделиться ссылкой-->
+        <div class="popup-content" id="shere">
+          <button class="popup-close" data-popup-close></button>
+          <h3 class="popup__title">Пригласить друга</h3>
+          <p class="popup__subtitle">Скопируйте и отправьте ссылку другу, чтобы принять участие в розыгрыше специального приза</p>
+          <button class="button button--red medium full" data-shere-link="https://t.me/Milka_PromoNY26_bot?start=123456789012">
+            <span class="ellipsis">Реферальная ссылка</span>
+            <img src="./../assets/img/svg/doc.svg" alt="Milka" />
+          </button>
+        </div>
+
+        <!--Тёмная всплывашка-->
+        <div class="popup-content popup-content--dark" id="test">
+          <button class="popup-close" data-popup-close></button>
+          <h3 class="popup__title">Заголовок</h3>
+          <p class="popup__subtitle">Текст модалки, какой-то текст модалки, может занимать несколько строчек</p>
+          <button class="button button--white medium full" data-popup-close>
+            <span>КНОПКА</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/simplebar@latest/dist/simplebar.min.js"></script>
+    <script src="./../assets/js/scripts.js" type="module"></script>
+  </body>
+</html>

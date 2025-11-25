@@ -46,11 +46,11 @@ body {
   display: block;
   width: 100%;
 
-  min-height: calc(100svh - 232px);
+  min-height: calc(100vh - 232px);
   &.full {
-    min-height: 100svh;
+    min-height: 100vh;
     .section {
-      min-height: 100svh;
+      min-height: 100vh;
       display: flex;
       flex-direction: column;
       justify-content: center;

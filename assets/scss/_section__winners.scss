@@ -90,7 +90,7 @@
       transition: background-color 9999s ease-in-out 0s;
     }
     &.input--with-icon-left {
-      padding-left: 44px;
+      padding-left: 36px;
     }
   }
   .input-icon {
@@ -159,6 +159,14 @@
 
 .checks__left {
   width: 140px;
+  span {
+    display: block;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
   @media (max-width: 359px) {
     width: 130px;
   }

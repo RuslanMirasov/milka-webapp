@@ -1,0 +1,151 @@
+.user {
+  display: block;
+  position: relative;
+  width: 100%;
+  max-width: 330px;
+  height: 98px;
+  margin: auto;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  padding: 3px;
+  background: var(--yellow-gradient);
+
+  &:before,
+  &:after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 28px;
+    background: url('../img/ligths.webp') no-repeat center bottom;
+    background-size: 330px 28px;
+    left: 0px;
+  }
+
+  &:before {
+    bottom: 100%;
+  }
+
+  &:after {
+    top: 100%;
+    transform: scaleY(-1);
+  }
+}
+
+.user__info {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 14px;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, #614994, #876db8, #624b96);
+  box-shadow: inset 0px 0px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 18px;
+  padding: 20px;
+  text-transform: uppercase;
+  p,
+  span {
+    display: block;
+    width: 100%;
+    line-height: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  p {
+    font-weight: 600;
+    font-size: 24px;
+  }
+
+  span {
+    font-weight: 400;
+    font-size: 14px;
+  }
+}
+
+.empty {
+  display: flex;
+  position: relative;
+  width: 100%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  gap: 20px;
+
+  b,
+  p {
+    text-align: center;
+    font-size: 20px;
+    line-height: 1.2;
+    text-transform: uppercase;
+  }
+}
+
+.info-block {
+  display: inline-flex;
+  width: 100%;
+  margin-top: 40px;
+  position: relative;
+  flex-direction: column;
+  gap: 20px;
+  .swiper-slide {
+    img {
+      margin: auto;
+    }
+    p,
+    span {
+      display: block;
+      width: 100%;
+      font-size: 16px;
+      line-height: 1.2;
+      font-weight: 900;
+      text-align: center;
+      text-transform: uppercase;
+    }
+    span {
+      font-weight: 400;
+      text-align: center;
+      text-transform: none;
+    }
+  }
+  .swiper-arrow {
+    top: auto;
+    bottom: 60px;
+    &[data-arrow-prev] {
+      left: -20px;
+    }
+    &[data-arrow-next] {
+      right: -20px;
+    }
+  }
+}
+
+.table.table--checks {
+  text-transform: uppercase;
+  li {
+    align-items: center;
+  }
+  .checks__left {
+    span {
+      font-weight: 400;
+      font-size: 14px;
+      opacity: 1;
+      &:first-child {
+        opacity: 0.5;
+      }
+    }
+  }
+  .checks__right {
+    text-align: right;
+    b {
+      font-weight: 900;
+      font-family: var(--5ka);
+    }
+  }
+}

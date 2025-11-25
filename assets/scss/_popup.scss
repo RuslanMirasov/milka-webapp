@@ -92,7 +92,7 @@ body.locked {
     pointer-events: none;
     width: 100%;
     height: 3px;
-    background: var(--color);
+    background: var(--black);
     transition: 0s;
     transition: 0.3s;
   }
@@ -131,10 +131,11 @@ body.locked {
   user-select: none;
   border-radius: 20px;
   background: var(--white);
+  color: var(--black);
   padding: 30px;
 
   &.popup-content--dark {
-    background: var(--color);
+    background: #624a95;
     color: var(--white);
     .popup-close,
     .file-reset {
