@@ -128,11 +128,11 @@ a {
 .simplebar-track.simplebar-vertical {
   width: 6px;
   border-radius: 3px;
-  background: #dfdfdf;
+  background: rgba(255, 255, 255, 0.5);
 }
 
 .simplebar-scrollbar:before {
-  background-color: var(--black);
+  background-color: var(--white);
   width: 6px;
   left: 0px;
   right: 0px;

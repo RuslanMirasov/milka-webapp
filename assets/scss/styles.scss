@@ -1,10 +1,11 @@
 :root {
+  --crop: '5ka-crop', sans-serif;
   --5ka: '5ka', sans-serif;
   --heavy: 'lorrach-heavy', sans-serif;
 
   --white: #ffffff;
   --black: #333333;
-  --invalid: #ff002b;
+  --invalid: #fc7e93;
 
   --viola: #432e79;
   --viola-light: #9479c4;
@@ -33,3 +34,4 @@
 @import 'forms';
 @import 'popup';
 @import 'section__winners';
+@import 'select';

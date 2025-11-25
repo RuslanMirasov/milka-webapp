@@ -14,17 +14,8 @@
   margin-top: 20px;
   p {
     font-size: 14px;
+    line-height: 1;
     font-weight: 400;
-  }
-
-  br + p,
-  p:first-child {
-    font-family: var(--heavy);
-    text-transform: uppercase;
-    letter-spacing: 0.01em;
-    font-size: 16px;
-    color: var(--yellow-light);
-    padding-bottom: 4px;
   }
 }
 
